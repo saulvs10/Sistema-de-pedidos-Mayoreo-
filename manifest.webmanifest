@@ -1,14 +1,21 @@
 {
-  "name": "Sistema de pedidos Super Mass",
-  "short_name": "Super Mass",
+  "name": "Sistema de pedidos Super Bodegas Sandoval",
+  "short_name": "Bodegas Sandoval",
   "description": "Cotizador y pedidos de mayoreo para ruta.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "background_color": "#f5f7fb",
   "theme_color": "#2563eb",
-  "orientation": "portrait",
+  "orientation": "any",
   "lang": "es-MX",
   "categories": ["business", "productivity"],
-  "icons": []
+  "icons": [
+    {
+      "src": "./app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
 }

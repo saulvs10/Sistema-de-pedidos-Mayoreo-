@@ -1,8 +1,11 @@
-const CACHE_NAME = "super-mass-pwa-v19";
+const CACHE_NAME = "super-bodegas-sandoval-pwa-v85";
 const APP_SHELL = [
   "./",
   "./index.html",
-  "./manifest.webmanifest"
+  "./manifest.webmanifest",
+  "./app-icon.svg",
+  "./super-bodegas-sandoval-logo.png",
+  "./html5-qrcode.min.js"
 ];
 
 self.addEventListener("install", (event) => {
