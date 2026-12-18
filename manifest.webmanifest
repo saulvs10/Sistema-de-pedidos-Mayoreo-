@@ -2,14 +2,23 @@
   "name": "Sistema de pedidos Super Bodegas Sandoval",
   "short_name": "Bodegas Sandoval",
   "description": "Cotizador y pedidos de mayoreo para ruta.",
-  "start_url": "./index.html",
+  "id": "./",
+  "start_url": "./?source=pwa",
   "scope": "./",
   "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
   "background_color": "#f5f7fb",
   "theme_color": "#2563eb",
   "orientation": "any",
   "lang": "es-MX",
   "categories": ["business", "productivity"],
+  "shortcuts": [
+    {
+      "name": "Abrir ventas",
+      "short_name": "Ventas",
+      "url": "./?source=shortcut"
+    }
+  ],
   "icons": [
     {
       "src": "./app-icon.svg",
@@ -19,3 +28,4 @@
     }
   ]
 }
+
